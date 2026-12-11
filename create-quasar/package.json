@@ -41,7 +41,7 @@
     "@quasar/art": "workspace:^",
     "@quasar/update-notifier": "workspace:^",
     "ci-info": "^4.4.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "fs-extra": "^11.4.0",
     "kolorist": "^1.8.0",
     "tinyglobby": "^0.2.17"

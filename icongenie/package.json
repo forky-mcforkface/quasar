@@ -57,7 +57,7 @@
     "@quasar/art": "workspace:^",
     "@quasar/update-notifier": "workspace:^",
     "ci-info": "^4.4.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "elementtree": "^0.1.7",
     "fs-extra": "^11.4.0",
     "is-png": "^3.0.1",
